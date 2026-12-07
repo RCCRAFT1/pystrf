@@ -1,0 +1,16 @@
+# pystrf / strf frequency list.
+# One downlink per line:   NORAD_ID   DOWNLINK_MHz      (a satellite may appear on several lines)
+# The Waterfall tab only draws satellites listed here whose downlink falls inside your
+# recorded band (+/- the max Doppler shift), and only while they are above the horizon.
+#
+# Starter entries from memory: nominal values, VERIFY against the SatNOGS DB (db.satnogs.org)
+# before trusting them. Add your own satellites below.
+#
+# L-band weather HRPT
+25338  1702.500   # NOAA 15
+28654  1707.000   # NOAA 18
+33591  1698.000   # NOAA 19
+38771  1701.300   # Metop-B
+43689  1701.300   # Metop-C
+# VHF/UHF
+25544   145.800   # ISS voice/APRS downlink (also 437.800 for some modes)

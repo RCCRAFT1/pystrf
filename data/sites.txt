@@ -1,0 +1,16 @@
+# pystrf / strf sites.txt
+#
+# One observing site per line, whitespace separated:
+#   ID    AB   LATITUDE   LONGITUDE   ELEV_m   Observer name (rest of line)
+#
+#   ID         integer, up to 4 digits. You pick it; it ends up in your .dat files.
+#   AB         any 2-character abbreviation
+#   LATITUDE   decimal degrees, NORTH is positive  (S hemisphere negative)
+#   LONGITUDE  decimal degrees, EAST is positive   (US/Americas are NEGATIVE)
+#   ELEV_m     height above sea level in METERS
+#
+# Do not put a '#' inside an observer name (strf's C parser skips any line containing one).
+#
+# >>> EDIT THE LINE BELOW: replace lat/lon/elevation with your antenna's location. <<<
+# Placeholder values (0, 0) will give wrong Doppler curves until you change them.
+0001 YS    0.0000    0.0000       0   YourStationName
