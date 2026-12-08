@@ -104,3 +104,6 @@ python3 cli/tleupdate.py
 - Live SDR capture (rtl_sdr/hackrf/Pluto/gqrx piping into `rffft`) is
   supported via the CLI's stdin/fifo mode, same shell patterns as strf's
   README; the GUI's Capture tab is file-based.
+
+
+Attention! You may need to update your version of Tkinter if the GUI doesn't show up right away, like on a MacOS System.
